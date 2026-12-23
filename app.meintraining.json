@@ -1,0 +1,10 @@
+{
+  "version": 67,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/c8f413811a2f25f748f203447b58c2eacef94202/Kebo-NurChaos.apk",
+  "sha256": "20eb9c842d4f3c929ceeb4d611ef77926e39b75c1ee25ccf441957caf86c2243",
+  "size": 61592058,
+  "notes": [
+    "Kebo aktualisiert sich jetzt über diesen Knopf",
+    "Die App-Datei enthält keine eigenen Startdaten mehr"
+  ]
+}
