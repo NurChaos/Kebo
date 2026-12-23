@@ -1,10 +1,9 @@
 {
-  "version": 79,
-  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/296ab9a4b99778a16735e5f8cee27799bcca5804/Kebo-NurChaos.apk",
-  "sha256": "aaad2989f5052ffa989e3fb10ba718c225e545b01b58c4c479a58c5db048de67",
-  "size": 61731422,
+  "version": 82,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/e065e0cbcb541a4995bdb9e71b9f65b4ef0c7444/Kebo-NurChaos.apk",
+  "sha256": "16ee717209e2e5cd31dcd1bcf216f748173a7c2d81dbf788c2c87a19a6c6731c",
+  "size": 61739150,
   "notes": [
-    "Übungen gedrückt halten und in der Übersicht verschieben, das Live-Training folgt der Reihenfolge",
-    "Gerät besetzt? Im Live-Training die Reihenfolge für heute tauschen"
+    "Vertippt? Im Live-Training fertige Sätze oben antippen und Gewicht oder Wiederholungen ändern"
   ]
 }
