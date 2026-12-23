@@ -1,0 +1,10 @@
+{
+  "version": 64,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/0a2150adcbcf573f3303beacc060e3f1d4da10b7/Kebo.apk",
+  "sha256": "d470f83c75a586bbd2f0e32f3a4b3ef03bb619e40805aa2c35ec6080a4e71780",
+  "size": 61592130,
+  "notes": [
+    "Körperwerte aus einem Samsung-Health-Screenshot übernehmen",
+    "Neue Versionen direkt in der App laden"
+  ]
+}
