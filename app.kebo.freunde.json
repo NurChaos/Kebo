@@ -1,10 +1,10 @@
 {
-  "version": 74,
-  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/e7c0c3f67ae7be98feb385f0cd0e6a49e49554a5/Kebo.apk",
-  "sha256": "8c9260f91849a6134a26ed312f66a965cee30521b8bae7b1b4f5e6585ccf8d9a",
-  "size": 61690698,
+  "version": 79,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/296ab9a4b99778a16735e5f8cee27799bcca5804/Kebo.apk",
+  "sha256": "f7d6768fb2ef82d6eb8962e9b9ce3e529415090b9cd10adfbda87c3bcea0b185",
+  "size": 61731494,
   "notes": [
-    "Drei Geheimcodes: Tippe siebenmal schnell auf den kleinen Kebo auf der Startseite",
-    "Verständlichere Meldung, wenn beim Aktualisieren etwas fehlt"
+    "Übungen gedrückt halten und in der Übersicht verschieben, das Live-Training folgt der Reihenfolge",
+    "Gerät besetzt? Im Live-Training die Reihenfolge für heute tauschen"
   ]
 }
