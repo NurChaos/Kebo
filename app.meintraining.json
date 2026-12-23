@@ -1,10 +1,10 @@
 {
-  "version": 67,
-  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/c8f413811a2f25f748f203447b58c2eacef94202/Kebo-NurChaos.apk",
-  "sha256": "20eb9c842d4f3c929ceeb4d611ef77926e39b75c1ee25ccf441957caf86c2243",
-  "size": 61592058,
+  "version": 74,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/e7c0c3f67ae7be98feb385f0cd0e6a49e49554a5/Kebo-NurChaos.apk",
+  "sha256": "469a5028edf95c421de10a77fae37a1c01c890cb74af85b73f8b4d2faad623f3",
+  "size": 61690626,
   "notes": [
-    "Kebo aktualisiert sich jetzt über diesen Knopf",
-    "Die App-Datei enthält keine eigenen Startdaten mehr"
+    "Drei Geheimcodes: Tippe siebenmal schnell auf den kleinen Kebo auf der Startseite",
+    "Verständlichere Meldung, wenn beim Aktualisieren etwas fehlt"
   ]
 }
