@@ -2,7 +2,7 @@
 
 Trainings-App für Android ab Version 9, von NurChaos.
 
-**[Neueste Version herunterladen](https://github.com/NurChaos/Kebo/releases/latest)** (Datei `Kebo-Freunde-….apk`)
+**[Kebo herunterladen](https://github.com/NurChaos/Kebo/raw/main/Kebo.apk)**
 
 Neue Versionen bietet Kebo danach selbst an. Deine Trainings, Werte und Fotos bleiben auf deinem Handy.
 
