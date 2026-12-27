@@ -1,11 +1,11 @@
 {
-  "version": 88,
-  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/416b15a5b1384ad007ce199ff2d17be3508bce67/Kebo.apk",
-  "sha256": "f03ead905f002a1d27e7315be0c7141dfc245d6383cf433fdf953178ac1c1aa4",
-  "size": 61782286,
+  "version": 90,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/0547cbabea44ca0716469a97cb1cda66a9f3ae18/Kebo.apk",
+  "sha256": "958b713068f7996a51f3fd10ee3f94bdeb8f02122eb21b6277c231256f8c3a6a",
+  "size": 61789318,
   "notes": [
-    "Weihnachten: Vom 24. bis 26. Dezember schneit es in Kebo, mit Lichterkette und Weihnachtsmütze",
-    "Silvester: Feuerwerk, Wunderkerzen und ein Countdown bis Mitternacht",
-    "Danach ist dein Look von selbst wieder da. Abschalten geht in den Einstellungen"
+    "Sonntagstraining mit einem Tipp auf Montag verschieben, auf der Startseite",
+    "Vergessen zu tippen? Kebo bietet das offene Sonntagstraining am Montag zum Nachholen an",
+    "Das Montagstraining zählt für die alte Woche, der nächste Sonntag bleibt geplant"
   ]
 }
