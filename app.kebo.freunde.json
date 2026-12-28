@@ -1,11 +1,11 @@
 {
-  "version": 90,
-  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/0547cbabea44ca0716469a97cb1cda66a9f3ae18/Kebo.apk",
-  "sha256": "958b713068f7996a51f3fd10ee3f94bdeb8f02122eb21b6277c231256f8c3a6a",
-  "size": 61789318,
+  "version": 96,
+  "url": "https://raw.githubusercontent.com/NurChaos/Kebo/a9ef15ed645f56bf8c05c0cfd2d727ec09f040bf/Kebo.apk",
+  "sha256": "c64b7aa51315426873700439bba57e35fe1ed9c351feb54c330f34bf4136b820",
+  "size": 61832794,
   "notes": [
-    "Sonntagstraining mit einem Tipp auf Montag verschieben, auf der Startseite",
-    "Vergessen zu tippen? Kebo bietet das offene Sonntagstraining am Montag zum Nachholen an",
-    "Das Montagstraining zählt für die alte Woche, der nächste Sonntag bleibt geplant"
+    "Planks ohne Tippen: einmal starten, dann laufen Sätze und Pausen von allein, mit Ton und Vibration",
+    "Früher runter? Einmal auf den Bildschirm tippen, dann zählt nur die gehaltene Zeit",
+    "Die Gym-Karte zählt dein bewegtes Gewicht in Tims (150 kg), abschaltbar in den Einstellungen"
   ]
 }
